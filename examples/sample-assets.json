@@ -1,0 +1,80 @@
+[
+  {
+    "brand": "Dell",
+    "category": "electronics",
+    "currency": "BRL",
+    "model": "XPS 13 9310",
+    "name": "Notebook Dell XPS 13",
+    "notes": "Main work laptop",
+    "purchase_date": "2024-06-15",
+    "purchase_price": "7500.00",
+    "room": "Office",
+    "serial": "NB-2024-001",
+    "tags": [
+      "work",
+      "essential"
+    ],
+    "warranty_months": 24
+  },
+  {
+    "brand": "CasaDesign",
+    "category": "furniture",
+    "currency": "BRL",
+    "model": "Comfort 3S",
+    "name": "Sofa 3-seater",
+    "purchase_date": "2023-03-10",
+    "purchase_price": "3200.00",
+    "room": "Living Room",
+    "tags": [
+      "home"
+    ],
+    "warranty_months": 12
+  },
+  {
+    "brand": "Brastemp",
+    "category": "appliances",
+    "currency": "BRL",
+    "model": "Frost Free 375L",
+    "name": "Refrigerator Frost Free",
+    "purchase_date": "2022-11-20",
+    "purchase_price": "4200.00",
+    "replacement_value": "5100.00",
+    "room": "Kitchen",
+    "serial": "FR-8891",
+    "tags": [
+      "home",
+      "essential"
+    ],
+    "warranty_months": 12
+  },
+  {
+    "brand": "Bosch",
+    "category": "tools",
+    "currency": "BRL",
+    "model": "GSR 120-LI",
+    "name": "Cordless drill",
+    "purchase_date": "2025-01-05",
+    "purchase_price": "650.00",
+    "room": "Garage",
+    "serial": "DR-5520",
+    "tags": [
+      "diy"
+    ],
+    "warranty_months": 12
+  },
+  {
+    "brand": "Apple",
+    "category": "electronics",
+    "currency": "BRL",
+    "model": "iPhone 13",
+    "name": "Smartphone iPhone 13",
+    "purchase_date": "2026-03-01",
+    "purchase_price": "3800.00",
+    "room": "Office",
+    "serial": "PH-2025-777",
+    "tags": [
+      "work"
+    ],
+    "warranty_months": 12
+  }
+]
