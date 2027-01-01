@@ -1,0 +1,88 @@
+$ assettrack import examples/sample-assets.json
+imported 5 asset(s)
+
+$ assettrack list
+  4  Cordless drill             tools        Garage       2025-01-05  BRL    650.00  warranty 2026-01-05 (expired)  now BRL    500.50
+  1  Notebook Dell XPS 13       electronics  Office       2024-06-15  BRL   7500.00  warranty 2026-06-15 (expired)  now BRL   3750.00
+  3  Refrigerator Frost Free    appliances   Kitchen      2022-11-20  BRL   4200.00  warranty 2023-11-20 (expired)  now BRL   1627.50
+  5  Smartphone iPhone 13       electronics  Office       2026-03-01  BRL   3800.00  warranty 2027-03-01 (active)   now BRL   3230.00
+  2  Sofa 3-seater              furniture    Living Room  2023-03-10  BRL   3200.00  warranty 2024-03-10 (expired)  now BRL   2000.00
+
+$ assettrack stats
+assets: 5
+total purchase value:    19350.00
+total current value:     11108.00
+total replacement value: 20250.00
+warranty active: 1  expired: 4
+by category:
+  appliances       1 asset(s)  purchase    4200.00  current    1627.50
+  electronics      2 asset(s)  purchase   11300.00  current    6980.00
+  furniture        1 asset(s)  purchase    3200.00  current    2000.00
+  tools            1 asset(s)  purchase     650.00  current     500.50
+by room:
+  Garage           1 asset(s)  purchase     650.00  current     500.50
+  Kitchen          1 asset(s)  purchase    4200.00  current    1627.50
+  Living Room      1 asset(s)  purchase    3200.00  current    2000.00
+  Office           2 asset(s)  purchase   11300.00  current    6980.00
+top assets by current value:
+    1  Notebook Dell XPS 13       current    3750.00
+    5  Smartphone iPhone 13       current    3230.00
+    2  Sofa 3-seater              current    2000.00
+    3  Refrigerator Frost Free    current    1627.50
+    4  Cordless drill             current     500.50
+
+$ assettrack demo   (temporary store; your data file is not touched)
+demo store (temporary, your data file was not touched): 5 sample asset(s), today = 2026-12-31
+
+  4  Cordless drill             tools        Garage       2025-01-05  BRL    650.00  warranty 2026-01-05 (expired)  now BRL    500.50
+  1  Notebook Dell XPS 13       electronics  Office       2024-06-15  BRL   7500.00  warranty 2026-06-15 (expired)  now BRL   3750.00
+  3  Refrigerator Frost Free    appliances   Kitchen      2022-11-20  BRL   4200.00  warranty 2023-11-20 (expired)  now BRL   1627.50
+  5  Smartphone iPhone 13       electronics  Office       2026-03-01  BRL   3800.00  warranty 2027-03-01 (active)   now BRL   3230.00
+  2  Sofa 3-seater              furniture    Living Room  2023-03-10  BRL   3200.00  warranty 2024-03-10 (expired)  now BRL   2000.00
+
+assets: 5
+total purchase value:    19350.00
+total current value:     11108.00
+total replacement value: 20250.00
+warranty active: 1  expired: 4
+by category:
+  appliances       1 asset(s)  purchase    4200.00  current    1627.50
+  electronics      2 asset(s)  purchase   11300.00  current    6980.00
+  furniture        1 asset(s)  purchase    3200.00  current    2000.00
+  tools            1 asset(s)  purchase     650.00  current     500.50
+by room:
+  Garage           1 asset(s)  purchase     650.00  current     500.50
+  Kitchen          1 asset(s)  purchase    4200.00  current    1627.50
+  Living Room      1 asset(s)  purchase    3200.00  current    2000.00
+  Office           2 asset(s)  purchase   11300.00  current    6980.00
+top assets by current value:
+    1  Notebook Dell XPS 13       current    3750.00
+    5  Smartphone iPhone 13       current    3230.00
+    2  Sofa 3-seater              current    2000.00
+    3  Refrigerator Frost Free    current    1627.50
+    4  Cordless drill             current     500.50
+
+$ assettrack show 1
+{
+  "id": 1,
+  "name": "Notebook Dell XPS 13",
+  "category": "electronics",
+  "room": "Office",
+  "brand": "Dell",
+  "model": "XPS 13 9310",
+  "serial": "NB-2024-001",
+  "purchase_date": "2024-06-15",
+  "purchase_price": "7500.00",
+  "currency": "BRL",
+  "warranty_months": 24,
+  "notes": "Main work laptop",
+  "tags": [
+    "work",
+    "essential"
+  ],
+  "replacement_value": null,
+  "warranty_until": "2026-06-15",
+  "warranty_active": false,
+  "current_value": "3750.00",
+  "effective_replacement_value": "7500.00"
+}
